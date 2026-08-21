@@ -1,0 +1,27 @@
+{
+  "name": "cypress-e2e-framework",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/gaurav2725-qa/cypress-e2e-framework.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/gaurav2725-qa/cypress-e2e-framework/issues"
+  },
+  "homepage": "https://github.com/gaurav2725-qa/cypress-e2e-framework#readme",
+  "devDependencies": {
+    "cypress": "^15.21.0"
+  },
+  "allowScripts": {
+    "cypress@15.21.0": true
+  }
+}
