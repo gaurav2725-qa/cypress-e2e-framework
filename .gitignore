@@ -1,0 +1,13 @@
+node_modules/
+cypress/videos/
+cypress/screenshots/
+coverage/
+dist/
+.env
+.env.*
+!.env.example
+logs/
+*.log
+.idea/awsToolkit.xml
+.idea/modules.xml
+*.iml
