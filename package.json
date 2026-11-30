@@ -4,7 +4,8 @@
   "description": "",
   "main": "index.js",
   "scripts": {
-    "test": "cypress run"
+    "start:fixture": "node cypress/fixture-server.js",
+    "test": "node scripts/run-cypress.js"
   },
   "repository": {
     "type": "git",

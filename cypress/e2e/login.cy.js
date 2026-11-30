@@ -1,7 +1,7 @@
-describe('Login Page — the-internet.herokuapp.com', () => {
+describe('Local fixture login page', () => {
 
   beforeEach(() => {
-    cy.visit('https://the-internet.herokuapp.com/login');
+    cy.visit('/login');
     cy.fixture('users').as('users');
   });
 
