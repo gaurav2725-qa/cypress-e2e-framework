@@ -2,6 +2,20 @@
 
 Browser end-to-end tests implemented with Cypress.
 
+## Description and workflow
+
+**Description:** A Cypress browser end-to-end test project with a local login fixture for login, invalid-
+login feedback, protected-page access, and logout.
+
+**Workflow:**
+1. `npm test` starts the fixture on loopback and runs Cypress headlessly.
+2. Cypress exercises the login and session flows using demo fixture credentials.
+3. The test command stops the fixture when the run finishes; the fixture is for testing, not
+   production authentication.
+
+**Run and validate:** Install dependencies with `npm ci`, then run
+   `npm test`.
+
 ## Requirements
 
 - Node.js
