@@ -23,6 +23,7 @@ jobs:
         uses: cypress-io/github-action@v6
         with:
           browser: electron
+          command: npm test
 
       - name: Upload Screenshots (on failure)
         uses: actions/upload-artifact@v4
